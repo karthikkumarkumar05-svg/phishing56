@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram Login</title>
+    <style>
+        body {
+            background-color: #fafafa;
+            font-family: Arial, sans-serif;
+        }
+
+```
+    .container {
+        width: 350px;
+        margin: 50px auto;
+        text-align: center;
+    }
+
+    .login-box {
+        background: white;
+        border: 1px solid #dbdbdb;
+        padding: 30px;
+    }
+
+    .logo {
+        font-family: 'Brush Script MT', cursive;
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 6px 0;
+        border: 1px solid #dbdbdb;
+        border-radius: 3px;
+        background-color: #fafafa;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #0095f6;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        margin-top: 10px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #007acc;
+    }
+
+    .divider {
+        margin: 15px 0;
+        color: #999;
+    }
+
+    .signup-box {
+        background: white;
+        border: 1px solid #dbdbdb;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    a {
+        text-decoration: none;
+        color: #0095f6;
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: gray;
+    }
+</style>
+```
+
+</head>
+<body>
+
+<div class="container">
+
+```
+<div class="login-box">
+    <div class="logo">Instagram</div>
+
+    <form>
+        <input type="text" placeholder="Phone number, username, or email">
+        <input type="password" placeholder="Password">
+        <button type="submit">Log In</button>
+    </form>
+
+    <div class="divider">OR</div>
+
+    <p><a href="#">Log in with Facebook</a></p>
+    <p><a href="#">Forgot password?</a></p>
+</div>
+
+<div class="signup-box">
+    <p>Don't have an account? <a href="#">Sign up</a></p>
+</div>
+
+<div class="footer">
+    <p>© 2026 Instagram from Meta</p>
+</div>
+```
+
+</div>
+
+</body>
+</html>
